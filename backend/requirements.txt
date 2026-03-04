@@ -1,0 +1,10 @@
+python-dotenv==1.0.1
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+pandas==2.2.0
+faiss-cpu==1.13.2
+openai>=1.55.0
+numpy==1.26.4
+# Bump pydantic to a Python 3.13–compatible version
+pydantic==2.10.6

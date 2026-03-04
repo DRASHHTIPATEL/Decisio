@@ -1,0 +1,16 @@
+date,region,product,revenue,units,channel
+2024-01-15,North,Widget A,12500,250,Online
+2024-01-15,South,Widget A,8200,164,Retail
+2024-01-15,East,Widget B,18900,315,Online
+2024-01-16,North,Widget A,13200,264,Online
+2024-01-16,South,Widget B,9100,130,Retail
+2024-01-16,West,Widget A,7600,152,Wholesale
+2024-01-17,North,Widget B,14500,242,Online
+2024-01-17,East,Widget A,9800,196,Retail
+2024-01-17,South,Widget B,11200,160,Online
+2024-01-18,West,Widget A,5400,108,Retail
+2024-01-18,North,Widget B,16800,280,Online
+2024-01-18,East,Widget A,10200,204,Wholesale
+2024-01-19,South,Widget A,7200,144,Online
+2024-01-19,North,Widget A,15800,316,Retail
+2024-01-19,East,Widget B,13400,223,Online
